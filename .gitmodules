@@ -1,0 +1,12 @@
+[submodule "dognition"]
+	path = School Work/DS311 Group Project - Excel
+	url = https://github.com/KennyVeloso/DS311-Group-Project-Excel.git
+[submodule "python"]
+	path = School Work/Python Homework
+	url = https://github.com/KennyVeloso/-Python-HW.git
+[submodule "r"]
+	path = School Work/R Homework
+	url = https://github.com/KennyVeloso/R-HW.git
+[submodule "sql"]
+	path = School Work/SQL Homework
+	url = https://github.com/KennyVeloso/SQL-HW.git
